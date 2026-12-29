@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goushik - Resume</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background: #e8f5f3;
+    color: #064c50;
+}
+
+.resume {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: #f5fbf9;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #b8d4d0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 25px;
+    background: #d8eeeb;
+    border-radius: 10px;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #087477;
+}
+
+.header h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.header h3 {
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+h2 {
+    border-bottom: 3px solid #087477;
+    padding-bottom: 8px;
+    color: #07565a;
+}
+
+p, li {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+@media(max-width:600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 32px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+    <div class="header">
+        <img src="4073.jpg" class="profile-photo"
+        alt="Goushik Photo">
+
+        <div>
+            <h1>GOUSHIK</h1>
+            <h3>STUDENT</h3>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div>
+            <h2>Contact</h2>
+            <p>📞 8531851231</p>
+            <p>✉️ igoushik821@gmail.com</p>
+            <p>📍 Perundurai, Erode, Tamil Nadu</p>
+
+            <h2>Education</h2>
+            <p><b>2025</b></p>
+            <p><b>Bharathiyar University</b></p>
+            <p>Bachelor of Information Technology in Sattur College of Arts and Science</p>
+
+            <h2>Skills</h2>
+            <ul>
+                <li>Communication</li>
+                <li>Excel</li>
+                <li>Public Speaker</li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Profile</h2>
+            <p>
+                A first-year undergraduate student eager to learn,
+                grow, and gain practical exposure while developing
+                strong academic and professional skills.
+            </p>
+
+            <h2>Experience</h2>
+            <p>
+                Fresher with strong academic background and
+                hands-on knowledge in projects eager to apply
+                theoretical knowledge in practical workplace.
+            </p>
+
+            <h2>Language</h2>
+            <ul>
+                <li>Tamil</li>
+                <li>English</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
